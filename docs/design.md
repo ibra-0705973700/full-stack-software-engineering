@@ -24,7 +24,7 @@
 
 ### Community
 
-- `id`, `name`, `description`, `type`, `ownerId`, `createdAt`
+- `id`, `name`, `description`, `type`, `createdAt`
 
 ### Membership
 
